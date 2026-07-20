@@ -1,0 +1,6 @@
+--- Stock Portfolio Summary ---
+Stock	Qty	Price	Total
+-----------------------------------
+AAPL	67	$180	$12060
+-----------------------------------
+Total Investment: $12060
